@@ -1,0 +1,57 @@
+{
+  "site_id": "cs2_mayo",
+  "short_code": "CS2",
+  "display_name": "Mayo, Yukon",
+  "latitude": 63.62,
+  "longitude": -135.87,
+  "color": "#DE8F05",
+  "demand": {
+    "mine_reference": "Victor Diamond Mine (119.73 GWh/yr, Romero 2016 Table A2-1)",
+    "load_profile_path": "data/victor_mine_hourly_load.csv",
+    "peak_demand_kw": 15970.0,
+    "annual_demand_kwh": 119729980.0,
+    "annual_diesel_litres": 28962259.31301403,
+    "diesel_kwh_per_litre": 10.6,
+    "generator_efficiency": 0.39,
+    "diesel_price_usd_per_litre": 1.13
+  },
+  "wind": {
+    "station_name": "MAYO A",
+    "climate_id": "2100702",
+    "anemometer_height_m": 10.0,
+    "min_ground_clearance_m": 15.0
+  },
+  "solar": {
+    "data_format": "nasa_power",
+    "skiprows": 0,
+    "file_glob": "POWER_Point_Hourly_*.csv",
+    "lst_utc_offset_hours": -7.0
+  },
+  "geothermal": {
+    "depths_m": [3500.0, 4500.0, 5500.0, 6500.0, 7500.0, 10000.0],
+    "temperatures_c": [150.0, 175.0, 225.0, 250.0, 300.0, 350.0],
+    "krr_alpha": 0.007,
+    "krr_gamma": 5e-09,
+    "krr_n_constraints": 400,
+    "surface_temp_c": -1.4147,
+    "gradient_c_per_km": 31.0,
+    "rock_conductivity_w_mk": 3.0,
+    "fluid_density_kg_m3": 1001.0,
+    "sg_reservoir": 1.001,
+    "sg_column": 1.0,
+    "brine_rho_planning_kg_m3": 1001.0,
+    "static_lift_m": 43.035,
+    "n_wells": 2,
+    "silica_water_activity": 1.0
+  },
+  "sources": {
+    "mine_demand": "Victor Diamond Mine hourly load (119.73 GWh/yr, 15.97 MW peak): Romero (2016), Appendix A2, Table A2-1 (printed pp. 347-354; PDF pp. 372-379), https://laurentian.scholaris.ca/items/4df6ec6a-9ec9-4a94-993c-b0d9ab0250a2 (transcribed to data/victor_mine_hourly_load.csv)",
+    "wind_and_temp": "ECCC Historical Hourly Climate Data, MAYO A (Climate ID 2100702 / StationID 51426, 2024): https://climate.weather.gc.ca/historical_data/search_historic_data_stations_e.html?StationID=51426&station=MAYO+A&timeframe=2",
+    "solar_ghi": "NASA POWER hourly ALLSKY_SFC_SW_DWN (2005-2017, lat 63.61639, lon -135.86833, UTC): https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-135.86833&latitude=63.61639&format=CSV&time-standard=UTC",
+    "temperature_depth": "Grasby, Majorowicz & Ko (2009), GSC Open File 6167: https://emrlibrary.gov.yk.ca/gsc/open_files/6167.pdf",
+    "geothermal_gradient": "Mayo, Yukon gradient (31 C/km): NRCan Open Data https://osdp-psdo.canada.ca/dp/en/search/metadata/NRCAN-OPENDATA-1-4da46722-29a0-4c15-b43d-c35c506b1b3d",
+    "rock_conductivity": "Mayo-specific thermal conductivity (3.0 W/m-K): Yukon Geological Survey MR 19 https://ygsftp.gov.yk.ca/publications/miscellaneous/Reports/MR_19.pdf",
+    "brine_salinity_and_sg": "Freshwater/metamorphic (~1,100 ppm deep / ~300 ppm shallow TDS -> SG_res=1.001, SG_col=1.000): Yukon Geological Survey Open File 2018-2 (Geochemistry of Thermal Waters, Tintina Fault zone)",
+    "static_lift": "Conservative 43.035 m static water level (artesian optimistic ~5 m): NNDFN-SW1 Well Log (https://map-data.service.yukon.ca/Archive/Community_Services/pdffiles/Mayo/Na-choNyakDunFirstNation/NNDFN-SW1%20Well%20Log.pdf) & Village of Mayo Water Supply System (https://map-data.service.yukon.ca/Archive/Community_Services/pdffiles/Mayo/CommunityWaterSupply/Village%20of%20Mayo%20Water%20Supply%20System.pdf)"
+  }
+}

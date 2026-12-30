@@ -1,0 +1,180 @@
+{
+    "ideal_fluid": "R1233zd(E)",
+    "ideal_p3_frac": 0.4580146749015696,
+    "ideal_depth": 5099.999994443663,
+    "ideal_flow_rate": 139.99999862249283,
+    "LCOE": 0.36910536488114626,
+    "capex": 42631421.4803527,
+    "geo_wellfield_capex": 29573125.464050554,
+    "orc_surface_capex": 13058296.016302142,
+    "annual_generation": 11689840.729890302,
+    "net_capacity_class": "small",
+    "operations_maintenance": 816941.3188762146,
+    "P_ORC_kW": 2353.161684347483,
+    "P_gross_kW": 2719.1710196831395,
+    "pump_setting_depth_m": 345.65348602881613,
+    "eta_second_law_getem": 0.25523796179696784,
+    "eta_second_law_ref_10c": 0.22355056691873637,
+    "dT_pinch_bp_K": 12.5,
+    "fluid_gwp_100": 3.88,
+    "fluid_fugitive_g_per_kwh": 0.09326100551886567,
+    "monthly_profile": [
+        {
+            "month": 1,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        },
+        {
+            "month": 2,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 907626.5651858477
+        },
+        {
+            "month": 3,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        },
+        {
+            "month": 4,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 972457.034127694
+        },
+        {
+            "month": 5,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        },
+        {
+            "month": 6,
+            "net_kW": 1378.934681254043,
+            "monthly_kwh": 943191.3219777653
+        },
+        {
+            "month": 7,
+            "net_kW": 1262.6176128351785,
+            "monthly_kwh": 892418.1287519041
+        },
+        {
+            "month": 8,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        },
+        {
+            "month": 9,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 972457.034127694
+        },
+        {
+            "month": 10,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        },
+        {
+            "month": 11,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 972457.034127694
+        },
+        {
+            "month": 12,
+            "net_kW": 1421.7208101282076,
+            "monthly_kwh": 1004872.268598617
+        }
+    ],
+    "Emissions Intensity (g CO2e/kWh)": 49.04226666829222,
+    "alternatives": [
+        {
+            "ideal_fluid": "Pentane",
+            "ideal_p3_frac": 0.37539948577771354,
+            "ideal_depth": 5099.999999999792,
+            "ideal_flow_rate": 139.84394706778647,
+            "LCOE": 1.185035767370921,
+            "capex": 36980676.640722595,
+            "geo_wellfield_capex": 29599085.128741324,
+            "orc_surface_capex": 7381591.511981274,
+            "annual_generation": 3101657.0204328764,
+            "net_capacity_class": "small",
+            "operations_maintenance": 641367.6946999824,
+            "P_ORC_kW": 1327.7672443443366,
+            "P_gross_kW": 1648.6715543593896,
+            "pump_setting_depth_m": 345.40201801628046,
+            "eta_second_law_getem": 0.14418672381075914,
+            "eta_second_law_ref_10c": 0.14418672381075914,
+            "dT_pinch_bp_K": 12.5,
+            "fluid_gwp_100": 0.0,
+            "fluid_fugitive_g_per_kwh": 0.0,
+            "monthly_profile": [
+                {
+                    "month": 1,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 2,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 237935.33307430285
+                },
+                {
+                    "month": 3,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 4,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 254930.7140081816
+                },
+                {
+                    "month": 5,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 6,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 254930.7140081816
+                },
+                {
+                    "month": 7,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 8,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 9,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 254930.7140081816
+                },
+                {
+                    "month": 10,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                },
+                {
+                    "month": 11,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 254930.7140081816
+                },
+                {
+                    "month": 12,
+                    "net_kW": 372.70572223418367,
+                    "monthly_kwh": 263428.404475121
+                }
+            ],
+            "Emissions Intensity (g CO2e/kWh)": 170.2017306222373
+        }
+    ],
+    "allowed_fluids": [
+        "R1233zd(E)",
+        "R1234ze(E)",
+        "R1234yf",
+        "Butane",
+        "Isobutane",
+        "Pentane",
+        "Cyclopentane",
+        "Propane"
+    ]
+}

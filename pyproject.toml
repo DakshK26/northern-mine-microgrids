@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mine-energy"
+version = "1.0.0"
+description = "Data-driven, multi-objective evolutionary framework for low-carbon microgrids at remote mines in Northern Canada."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "CoolProp>=6.6",
+    "cvxpy>=1.5",
+    "matplotlib>=3.8",
+    "moocore>=0.3",
+    "numba>=0.60",
+    "numpy>=1.26,<2.3",
+    "osqp>=0.6.7",
+    "pandas>=2.2",
+    "pymoo>=0.6.1",
+    "scipy>=1.13",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mine_energy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "analysis"]
+addopts = "-q"

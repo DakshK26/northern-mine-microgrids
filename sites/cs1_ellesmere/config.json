@@ -1,0 +1,59 @@
+{
+  "site_id": "cs1_ellesmere",
+  "short_code": "CS1",
+  "display_name": "Ellesmere Island, Nunavut",
+  "latitude": 79.99,
+  "longitude": -85.81,
+  "color": "#0173B2",
+  "demand": {
+    "mine_reference": "Victor Diamond Mine (119.73 GWh/yr, Romero 2016 Table A2-1)",
+    "load_profile_path": "data/victor_mine_hourly_load.csv",
+    "peak_demand_kw": 15970.0,
+    "annual_demand_kwh": 119729980.0,
+    "annual_diesel_litres": 28962259.31301403,
+    "diesel_kwh_per_litre": 10.6,
+    "generator_efficiency": 0.39,
+    "diesel_price_usd_per_litre": 1.13
+  },
+  "wind": {
+    "station_name": "EUREKA A",
+    "climate_id": "2401208",
+    "anemometer_height_m": 10.0,
+    "min_ground_clearance_m": 15.0
+  },
+  "solar": {
+    "data_format": "cweeds",
+    "skiprows": 0,
+    "file_glob": "EUREKA_CWEEDS2011_*.csv",
+    "lst_utc_offset_hours": -6.0
+  },
+  "geothermal": {
+    "depths_m": [3500.0, 4500.0, 5500.0, 6500.0, 7500.0, 10000.0],
+    "temperatures_c": [50.0, 100.0, 125.0, 137.5, 150.0, 200.0],
+    "krr_alpha": 1e-05,
+    "krr_gamma": 3e-08,
+    "krr_n_constraints": 400,
+    "surface_temp_c": -15.1404,
+    "gradient_c_per_km": 23.0,
+    "rock_conductivity_w_mk": 3.5,
+    "fluid_density_kg_m3": 1055.0,
+    "sg_reservoir": 1.045,
+    "sg_column": 1.055,
+    "brine_rho_planning_kg_m3": 1055.0,
+    "static_lift_m": null,
+    "n_wells": 2,
+    "silica_water_activity": 0.95
+  },
+  "sources": {
+    "mine_demand": "Victor Diamond Mine hourly load (119.73 GWh/yr, 15.97 MW peak): Romero (2016), Appendix A2, Table A2-1 (printed pp. 347-354; PDF pp. 372-379), https://laurentian.scholaris.ca/items/4df6ec6a-9ec9-4a94-993c-b0d9ab0250a2 (transcribed to data/victor_mine_hourly_load.csv)",
+    "diavik_fuel_benchmark": "Diavik Diamond Mine historical 50M L/yr diesel benchmark: Arctic Council ACAP (https://arctic-council.org/about/working-groups/acap/home/projects/arctic-black-carbon-case-studies-platform/diavik-wind-farm-yellow-knife-canada)",
+    "diesel_price": "Diavik 2019 Sustainable Development Report (1.31 CAD/L -> 1.55 CAD/L -> 1.13 USD/L): https://www.miningnorth.com/_rsc/site-content/library/publications/2019_Diavik_Sustainable_Development_Report_Final.pdf",
+    "wind_and_temp": "ECCC GeoMet Historical Hourly Climate Data, EUREKA A (Climate ID 2401208, 2024)",
+    "solar_ghi": "CWEEDS 2011 hourly GHI for Eureka (2005-2017, kJ/m2 -> W/m2)",
+    "temperature_depth": "Grasby, Majorowicz & Ko (2009), GSC Open File 6167: https://emrlibrary.gov.yk.ca/gsc/open_files/6167.pdf",
+    "geothermal_gradient": "Resolute Bay proxy (23 C/km): https://geoconvention.com/wp-content/uploads/abstracts/2025/114490-geothermal-potential-for-resolute-bay-nu",
+    "rock_conductivity": "Sandstone with air in pores (3.5 W/m-K), USGS Open-File Report 88-441: https://pubs.usgs.gov/of/1988/0441/report.pdf",
+    "brine_salinity_and_sg": "Gypsum Hill springs near Eureka (7-8 wt% NaCl): https://pmc.ncbi.nlm.nih.gov/articles/PMC10494364/; NaCl specific volume Table A-4 (SG_res=1.045, SG_col=1.055): Rogers & Pitzer (1982), https://doi.org/10.1063/1.555660",
+    "static_lift": "Dynamic hydrostatic equilibrium from reservoir-vs-column density contrast (no site well-head measurement)"
+  }
+}

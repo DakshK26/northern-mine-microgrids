@@ -1,0 +1,16 @@
+site,input,value
+CS1,all_capital_costs,1.971895310140628
+CS1,diesel_price_usd_per_l,0.6136155981911744
+CS1,discount_rate,0.16463011161956606
+CS1,wind_capital_cost,6.697203205874699
+CS1,smr_capital_cost,2.189030564331061
+CS2,all_capital_costs,4.081731605752637
+CS2,diesel_price_usd_per_l,0.2140680801711314
+CS2,discount_rate,0.3653334149387365
+CS2,geo_capital_cost,4.081731605752637
+CS3,all_capital_costs,2.7365312310226653
+CS3,diesel_price_usd_per_l,0.3709409272030961
+CS3,discount_rate,0.23965977081553688
+CS3,wind_capital_cost,11.369888124159619
+CS3,solar_capital_cost,19.711006318475448
+CS3,geo_capital_cost,3.8963168292338457

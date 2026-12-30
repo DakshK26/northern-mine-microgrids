@@ -1,0 +1,89 @@
+section,site,quantity,value
+5.2,CS1,reference: initial investment (million USD),170.81178127167948
+S5.1,CS1,reference: capital including discounted replacements (million USD),171.02396057926725
+S5.1,CS1,reference: annual operating cost (million USD),7.758989214336644
+5.2,CS1,reference: hours without wind output,1294.0
+5.2,CS1,optimized: initial investment (million USD),188.2249265593526
+S5.1,CS1,optimized: capital including discounted replacements (million USD),188.82976714802768
+S5.1,CS1,optimized: annual operating cost (million USD),7.5006088535975906
+5.2,CS1,optimized: hours without wind output,794.0
+5.2,CS2,reference: initial investment (million USD),207.58298651421396
+S5.1,CS2,reference: capital including discounted replacements (million USD),208.41684051357353
+S5.1,CS2,reference: annual operating cost (million USD),8.073085667073213
+5.2,CS2,reference: geothermal output before curtailment (GWh),36.6424002758982
+5.2,CS2,reference: geothermal initial investment (million USD),64.00857529560751
+5.2,CS2,reference: sum of peak net plant output (MW),6.316545659887077
+5.2,CS2,reference: hours without wind output,4404.0
+5.2,CS2,reference: geothermal share of demand in hours without wind (%),31.045969883933076
+5.2,CS2,optimized: initial investment (million USD),104.9130538729349
+S5.1,CS2,optimized: capital including discounted replacements (million USD),104.9130538729349
+S5.1,CS2,optimized: annual operating cost (million USD),2.7137241700087507
+5.2,CS2,optimized: geothermal output before curtailment (GWh),130.54741950628937
+5.2,CS2,optimized: geothermal initial investment (million USD),104.9130538729349
+5.2,CS2,optimized: sum of peak net plant output (MW),16.81489447331454
+5.2,CS3,reference: initial investment (million USD),203.38882525899
+S5.1,CS3,reference: capital including discounted replacements (million USD),203.7326495411649
+S5.1,CS3,reference: annual operating cost (million USD),7.861089386650736
+5.2,CS3,reference: geothermal output before curtailment (GWh),37.857763496244296
+5.2,CS3,reference: geothermal initial investment (million USD),64.17506689680424
+5.2,CS3,reference: sum of peak net plant output (MW),6.547093847459738
+5.2,CS3,reference: hours without wind output,2387.0
+5.2,CS3,reference: geothermal share of demand in hours without wind (%),32.6954970504562
+5.2,CS3,optimized: initial investment (million USD),144.63095079863376
+S5.1,CS3,optimized: capital including discounted replacements (million USD),148.21455055885943
+S5.1,CS3,optimized: annual operating cost (million USD),3.9348694148326775
+5.2,CS3,optimized: geothermal output before curtailment (GWh),94.69120817974463
+5.2,CS3,optimized: geothermal initial investment (million USD),90.31936960958869
+5.2,CS3,optimized: sum of peak net plant output (MW),12.568743412228665
+5.2,CS3,optimized: hours without wind output,1568.0
+5.2,CS3,optimized: geothermal share of demand in hours without wind (%),79.7696137362497
+5.3,CS2,single_design: curtailment (GWh),23.96174574755856
+5.3,CS2,single_design: smallest hourly surplus (kW),904.1666929302155
+5.3,CS2,single_design: sum of peak net plant output (MW),17.762280729400228
+5.3,CS2,one_type: curtailment (GWh),23.96174574755856
+5.3,CS2,one_type: smallest hourly surplus (kW),904.1666929302155
+5.3,CS2,one_type: sum of peak net plant output (MW),17.762280729400228
+5.3,CS2,two_stage: curtailment (GWh),10.817403423864773
+5.3,CS2,two_stage: smallest hourly surplus (kW),4.144839742584736
+5.3,CS2,two_stage: sum of peak net plant output (MW),16.814889304992196
+S4.2,CS3,single_design: LCOE (US cents/kWh) at the lowest disagreement,31.6120080346
+S4.2,CS3,single_design: emissions (g CO2e/kWh) at the lowest disagreement,72.400167366898
+S4.2,CS3,single_design: diesel share of demand (%) at the lowest disagreement,0.5420709432908951
+S4.2,CS3,two_stage: LCOE (US cents/kWh) at the lowest disagreement,31.6120083653
+S4.2,CS3,two_stage: emissions (g CO2e/kWh) at the lowest disagreement,85.954722958069
+S4.2,CS3,two_stage: diesel share of demand (%) at the lowest disagreement,2.7223422970479074
+5.4,CS1,change in diesel after the exchange (GWh),-0.44656932807076
+5.4,CS1,change in wind after the exchange (GWh),5.718366508457981
+5.4,CS1,change in pv after the exchange (GWh),0.0
+5.4,CS1,change in geo after the exchange (GWh),0.0
+5.4,CS1,change in nuclear after the exchange (GWh),-5.2711963905016335
+5.4,CS1,change in curtailment after the exchange (GWh),-5.718366508459869
+5.4,CS1,change in storage losses after the exchange (GWh),0.0
+5.4,CS3,change in diesel after the exchange (GWh),-0.5453924521036665
+5.4,CS3,change in wind after the exchange (GWh),0.8871876501541808
+5.4,CS3,change in pv after the exchange (GWh),-0.34199709577629717
+5.4,CS3,change in geo after the exchange (GWh),0.0
+5.4,CS3,change in nuclear after the exchange (GWh),0.0
+5.4,CS3,change in curtailment after the exchange (GWh),-0.4963420337662026
+5.4,CS3,change in storage losses after the exchange (GWh),-0.04905041833745875
+5.4,CS1,hours with non-diesel generation below demand,930.0
+5.4,CS1,"of these, hours covered by the battery alone",351.0
+5.4,CS1,annual shortfall before storage (GWh),1.0898941504767967
+5.4,CS1,diesel generation in December-February (%),80.40457307635155
+5.4,CS1,Fig. 4 week: hour of the year before the start,8387.0
+5.4,CS1,Fig. 4 week: consecutive hours of shortfall from the start,0.0
+5.4,CS1,Fig. 4 week: longest diesel operation (h),3.0
+5.4,CS1,Fig. 4 week: hours of battery charging,46.0
+5.4,CS1,Fig. 4 week: battery discharge (MWh),28.0692819110837
+5.4,CS2,hours with non-diesel generation below demand,0.0
+5.4,CS2,"of these, hours covered by the battery alone",0.0
+5.4,CS2,annual shortfall before storage (GWh),0.0
+5.4,CS3,hours with non-diesel generation below demand,3755.0
+5.4,CS3,"of these, hours covered by the battery alone",2270.0
+5.4,CS3,annual shortfall before storage (GWh),7.991312836010741
+5.4,CS3,diesel generation in December-February (%),48.47604274519481
+5.4,CS3,Fig. 4 week: hour of the year before the start,8387.0
+5.4,CS3,Fig. 4 week: consecutive hours of shortfall from the start,109.0
+5.4,CS3,Fig. 4 week: longest diesel operation (h),108.0
+5.4,CS3,Fig. 4 week: hours of battery charging,10.0
+5.4,CS3,Fig. 4 week: battery discharge (MWh),7.505010284847082

@@ -1,0 +1,57 @@
+{
+  "site_id": "cs3_fort_smith",
+  "short_code": "CS3",
+  "display_name": "Fort Smith, Northwest Territories",
+  "latitude": 60.02,
+  "longitude": -111.96,
+  "color": "#029E73",
+  "demand": {
+    "mine_reference": "Victor Diamond Mine (119.73 GWh/yr, Romero 2016 Table A2-1)",
+    "load_profile_path": "data/victor_mine_hourly_load.csv",
+    "peak_demand_kw": 15970.0,
+    "annual_demand_kwh": 119729980.0,
+    "annual_diesel_litres": 28962259.31301403,
+    "diesel_kwh_per_litre": 10.6,
+    "generator_efficiency": 0.39,
+    "diesel_price_usd_per_litre": 1.13
+  },
+  "wind": {
+    "station_name": "FORT SMITH A",
+    "climate_id": "2202201",
+    "anemometer_height_m": 10.0,
+    "min_ground_clearance_m": 15.0
+  },
+  "solar": {
+    "data_format": "nasa_power",
+    "skiprows": 9,
+    "file_glob": "POWER_Point_Hourly_*.csv",
+    "lst_utc_offset_hours": -7.0
+  },
+  "geothermal": {
+    "depths_m": [3500.0, 4500.0, 5500.0, 6500.0, 7500.0, 10000.0],
+    "temperatures_c": [150.0, 175.0, 200.0, 225.0, 250.0, 300.0],
+    "krr_alpha": 0.0001,
+    "krr_gamma": 5e-09,
+    "krr_n_constraints": 400,
+    "surface_temp_c": -0.9277,
+    "gradient_c_per_km": 33.49,
+    "rock_conductivity_w_mk": 2.5,
+    "fluid_density_kg_m3": 998.21,
+    "sg_reservoir": 1.00025,
+    "sg_column": 1.0002,
+    "brine_rho_planning_kg_m3": 1000.25,
+    "static_lift_m": 9.74,
+    "n_wells": 2,
+    "silica_water_activity": 1.0
+  },
+  "sources": {
+    "mine_demand": "Victor Diamond Mine hourly load (119.73 GWh/yr, 15.97 MW peak): Romero (2016), Appendix A2, Table A2-1 (printed pp. 347-354; PDF pp. 372-379), https://laurentian.scholaris.ca/items/4df6ec6a-9ec9-4a94-993c-b0d9ab0250a2 (transcribed to data/victor_mine_hourly_load.csv)",
+    "wind_and_temp": "ECCC GeoMet Historical Hourly Climate Data, FORT SMITH A (Climate ID 2202201, 2025); 1981-2010 reference normal (unused): https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?autofwd=1&stnID=1660",
+    "solar_ghi": "NASA POWER hourly ALLSKY_SFC_SW_DWN (2005-2017, lat 60.02, lon -111.96, UTC)",
+    "temperature_depth": "Grasby, Majorowicz & Ko (2009), GSC Open File 6167: https://emrlibrary.gov.yk.ca/gsc/open_files/6167.pdf",
+    "geothermal_gradient": "Linear regression of Fort Smith temperature-depth profile (33.49 C/km)",
+    "rock_conductivity": "Precambrian granite, Taltson Magmatic Zone / Fort Smith belt (2.5 W/m-K): Majorowicz & Hunt (2014) GJI (https://sites.ualberta.ca/~unsworth/papers/2014-Majorowicz-Hunt-Well-GJI.pdf) & GSC M183-2-7683-1 (https://publications.gc.ca/collections/collection_2017/rncan-nrcan/M183-2-7683-1-eng.pdf)",
+    "fluid_density_and_salinity": "Freshwater approximation (998.21 kg/m3 at 20 C, ~250 ppm TDS -> SG_res=1.00025, SG_col=1.0002): ITTC (https://www.ittc.info/media/11764/75-02-01-03.pdf), EngineeringToolbox (https://www.engineeringtoolbox.com/water-density-specific-weight-d_595.html), Fort Smith 2024 Drinking Water Results (https://www.maca.gov.nt.ca/sites/maca/files/resources/2024_drinking_water_quality_results.pdf), NWT Mackenzie Basin Groundwater Report 2016 (https://www.gov.nt.ca/sites/ecc/files/preliminary_state_of_groundwater_knowledge_in_the_transboundary_region_of_the_mackenzie_river_basin_nwt_march_2016.pdf), & https://www.sciencedirect.com/science/article/abs/pii/S0883292703001550",
+    "static_lift": "Measured monitoring-well groundwater depth (9.74 m): MVLWB Fort Smith Solid Waste Disposal Facility SNP 456-5 (2011): https://mvlwb.ca/Documents/MV2003L3-0006/Ft%20Smith%20-%202010%20Solid%20Waste%20Disposal%20Facility%20-%20SNP456-5-%20Sep%2021-11.pdf"
+  }
+}

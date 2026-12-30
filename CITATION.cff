@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this software or its data, please cite the article and this repository.
+title: "northern-mine-microgrids: model code, data and results"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/DakshK26/northern-mine-microgrids
+authors:
+  - given-names: Daksh
+    family-names: Khanna
+    affiliation: University of Toronto
+  - given-names: Karan
+    family-names: Kardam
+    affiliation: University of Toronto
+  - given-names: Minghan
+    family-names: Xu
+    affiliation: University of Toronto
+preferred-citation:
+  type: article
+  title: "Renewable energy integration for remote mines in Northern Canada: A data-driven, multi-objective evolutionary framework"
+  journal: Applied Energy
+  status: submitted
+  authors:
+    - given-names: Daksh
+      family-names: Khanna
+    - given-names: Karan
+      family-names: Kardam
+    - given-names: Minghan
+      family-names: Xu

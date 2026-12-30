@@ -1,0 +1,7 @@
+site,treatment,front,three_plus,wind_types,geo_types,system,LCOE_$/kWh,Emissions_gCO2e_per_kWh,Social_Disagreement_%,diesel_gwh,peak_diesel_mw,curtailed_gwh
+CS1,original,2240,0,1,0,"2x4.75 MW turbine (rotor 198 m, hub 175 m) + 70 m2 PV + 15 MW SMR + 1.4 MW/3 MWh battery",0.191856924914,23.415401046232,35.380563175692,0.6216170993587261,2.47,14.919366035068663
+CS1,unrestricted,2298,10,1,0,"2x4.75 MW turbine (rotor 198 m, hub 175 m) + 15 MW SMR + 1.8 MW/4 MWh battery",0.191982441111,23.220571785989,35.372255859212,0.5925211253883023,2.47,14.876011563262821
+CS2,original,1723,0,0,2,1x9.6 MW Butane plant (4.86 km) + 1x7.2 MW Pentane plant (5.10 km),0.09456002745,14.356418625576,33.0,0.0,0.0,10.817342381234347
+CS2,unrestricted,1761,45,0,2,1x9.6 MW Butane plant (4.86 km) + 1x7.2 MW Pentane plant (5.10 km),0.09456002745,14.356418625576,33.0,0.0,0.0,10.817342381234347
+CS3,original,1875,0,2,2,"1x4.75 MW turbine (rotor 199 m, hub 175 m) + 1x2.50 MW turbine (rotor 146 m, hub 174 m) + 1x9.6 MW Butane plant (5.10 km) + 1x3.0 MW R1233zd(E) plant (3.50 km) + 49,256 m2 PV + 6.4 MW/38 MWh battery",0.137860649366,46.845708087244,29.642951138844,3.4913363111390088,4.421957747709134,18.476737232019232
+CS3,unrestricted,1892,63,2,2,"1x4.75 MW turbine (rotor 199 m, hub 175 m) + 1x2.50 MW turbine (rotor 146 m, hub 174 m) + 1x9.6 MW Butane plant (5.10 km) + 1x3.0 MW R1233zd(E) plant (3.50 km) + 41,886 m2 PV + 5.4 MW/41 MWh battery",0.13711376005,46.534462696703,29.660064135896,3.4945819444768538,4.421957747709134,16.33029597196859

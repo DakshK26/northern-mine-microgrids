@@ -1,0 +1,21 @@
+assumption,tests,CS1,CS2,CS3
+Delivered diesel price,6,6,6,4
+Real discount rate,6,3,4,2
+Capital cost by technology,18,10,15,10
+Polling inputs,21,20,21,16
+Weibull fit and resampled winds,3,2,3,3
+Geothermal temperature shifts,6,5,6,4
+Carbon price,4,4,4,3
+SMR fuel cost,2,0,2,2
+Northern costs across technologies,1,1,1,0
+"Wind shear, icing and other losses",7,7,7,4
+"PV snow, degradation and albedo",8,6,8,8
+Enhanced geothermal system,1,1,0,0
+Reference equipment,4,4,1,0
+Technology exclusions,4,2,3,2
+Design classes and number of designs,4,4,4,4
+Annual diesel limit,7,3,6,3
+Removal of the cost ceiling,1,1,1,1
+Battery sizing,5,5,5,4
+Minimum reactor output,2,0,2,1
+Total,110,84,99,71

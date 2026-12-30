@@ -1,0 +1,16 @@
+site,mix,draws_pct
+CS1,wind,67.60000000000001
+CS1,wind+smr,29.599999999999998
+CS1,wind+pv,1.4000000000000001
+CS1,wind+geo,1.4000000000000001
+CS2,geo,93.2
+CS2,pv+geo,4.3999999999999995
+CS2,wind+geo,1.7999999999999998
+CS2,wind+pv+geo,0.4
+CS2,wind+pv+geo+smr,0.2
+CS3,wind+geo,41.4
+CS3,geo,37.4
+CS3,wind+pv+geo,20.4
+CS3,geo+smr,0.4
+CS3,wind+smr,0.2
+CS3,wind+geo+smr,0.2
